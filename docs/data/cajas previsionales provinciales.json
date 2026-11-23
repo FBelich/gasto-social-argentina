@@ -5,10 +5,10 @@
     "color": "#34C759",
     "color_light": "rgba(52,199,89,.12)",
     "anio_inicio": 2002,
-    "anio_fin": 2021,
-    "total_historico": 1243072,
-    "total_ultimo_anio": 502379,
-    "ultima_actualizacion": "2026-11-16 15:19"
+    "anio_fin": 2013,
+    "total_historico": 168038,
+    "total_ultimo_anio": 38712,
+    "ultima_actualizacion": "2026-11-23 17:48"
   },
   "timeseries": {
     "labels": [
@@ -22,10 +22,8 @@
       2009,
       2010,
       2011,
-      2018,
-      2019,
-      2020,
-      2021
+      2012,
+      2013
     ],
     "total": [
       2162,
@@ -38,10 +36,8 @@
       14639,
       17841,
       24119,
-      163721,
-      202715,
-      275580,
-      502379
+      30649,
+      38712
     ],
     "datasets": [
       {
@@ -57,10 +53,8 @@
           9829,
           12600,
           16561,
-          108796,
-          148831,
-          206921,
-          312775
+          21237,
+          26967
         ]
       },
       {
@@ -76,29 +70,8 @@
           2995,
           3480,
           5639,
-          34188,
-          33136,
-          49212,
-          95844
-        ]
-      },
-      {
-        "label": "A Unidades Familiares",
-        "data": [
-          0,
-          0,
-          0,
-          205,
-          281,
-          403,
-          449,
-          757,
-          355,
-          258,
-          10716,
-          10844,
-          10327,
-          47731
+          7040,
+          8205
         ]
       },
       {
@@ -114,86 +87,8 @@
           588,
           839,
           914,
-          1259,
-          1012,
-          1983,
-          11669
-        ]
-      },
-      {
-        "label": "Maquinaria y Equipo",
-        "data": [
-          0,
-          0,
-          0,
-          3,
-          5,
-          38,
-          1,
-          6,
-          8,
-          7,
-          2367,
-          769,
-          135,
-          12135
-        ]
-      },
-      {
-        "label": "Servicios No Personales",
-        "data": [
-          0,
-          0,
-          0,
-          33,
-          60,
-          88,
-          89,
-          114,
-          158,
-          167,
-          1447,
-          3525,
-          3938,
-          5819
-        ]
-      },
-      {
-        "label": "Construcciones del Dominio Privado",
-        "data": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1573,
-          1429,
-          257,
-          4999
-        ]
-      },
-      {
-        "label": "A Instituciones Privadas Sin Fines de Lucro",
-        "data": [
-          0,
-          0,
-          0,
-          106,
-          133,
-          185,
-          41,
-          29,
-          40,
-          79,
-          1002,
-          854,
-          740,
-          2781
+          1212,
+          1607
         ]
       },
       {
@@ -210,9 +105,41 @@
           0,
           0,
           0,
-          0,
-          0,
           0
+        ]
+      },
+      {
+        "label": "A Unidades Familiares",
+        "data": [
+          0,
+          0,
+          0,
+          205,
+          281,
+          403,
+          449,
+          757,
+          355,
+          258,
+          272,
+          402
+        ]
+      },
+      {
+        "label": "Servicios No Personales",
+        "data": [
+          0,
+          0,
+          0,
+          33,
+          60,
+          88,
+          89,
+          114,
+          158,
+          167,
+          191,
+          318
         ]
       },
       {
@@ -228,46 +155,95 @@
           109,
           130,
           166,
-          893,
-          1036,
-          1207,
-          1740
+          227,
+          283
+        ]
+      },
+      {
+        "label": "Bienes de Consumo",
+        "data": [
+          0,
+          0,
+          0,
+          16,
+          15,
+          13,
+          30,
+          128,
+          101,
+          126,
+          147,
+          326
+        ]
+      },
+      {
+        "label": "A Instituciones Privadas Sin Fines de Lucro",
+        "data": [
+          0,
+          0,
+          0,
+          106,
+          133,
+          185,
+          41,
+          29,
+          40,
+          79,
+          89,
+          157
+        ]
+      },
+      {
+        "label": "A los Organismos Internacionales",
+        "data": [
+          0,
+          0,
+          0,
+          98,
+          89,
+          43,
+          24,
+          34,
+          58,
+          72,
+          49,
+          74
         ]
       }
     ],
     "clasificador_usado": "clasificador_economico_8_digitos_desc"
   },
   "composition": {
-    "anio": 2021,
+    "anio": 2013,
     "cards": [
       {
         "labels": [
           "A las Universidades Nacionales",
           "A los Gobiernos Provinciales",
-          "A Unidades Familiares",
-          "Maquinaria y Equipo",
           "A las instituciones de enseñanza provinciales",
-          "Servicios No Personales",
-          "Construcciones del Dominio Privado",
+          "A Unidades Familiares",
           "Bienes de Consumo",
+          "Servicios No Personales",
+          "Sueldos y Salarios",
+          "A los Gobiernos Municipales",
           "A Instituciones Privadas Sin Fines de Lucro",
-          "Activos Intangibles",
+          "Maquinaria y Equipo",
           "Otros"
         ],
         "values": [
-          312775,
-          95844,
-          47731,
-          12135,
-          11669,
-          5819,
-          4999,
-          3489,
-          2781,
-          2089,
-          3049
+          26967,
+          8205,
+          1607,
+          402,
+          326,
+          318,
+          283,
+          180,
+          157,
+          113,
+          155
         ],
-        "total": 502379,
+        "total": 38712,
         "columna": "clasificador_economico_8_digitos_desc",
         "titulo": "Clasificador Economico 8 Digitos"
       },
@@ -275,18 +251,20 @@
         "labels": [
           "Tesoro Nacional",
           "Crédito Interno",
-          "Recursos con Afectación Específica",
           "Crédito Externo",
-          "Transferencias Externas"
+          "Transferencias Externas",
+          "Recursos con Afectación Específica",
+          "Transferencias Internas"
         ],
         "values": [
-          405595,
-          70006,
-          18176,
-          8597,
-          6
+          34215,
+          4063,
+          373,
+          49,
+          13,
+          0
         ],
-        "total": 502379,
+        "total": 38712,
         "columna": "fuente_financiamiento_desc",
         "titulo": "Fuente Financiamiento"
       },
@@ -297,11 +275,11 @@
           "Ciencia y Técnica"
         ],
         "values": [
-          495408,
-          5201,
-          1771
+          38177,
+          317,
+          218
         ],
-        "total": 502379,
+        "total": 38712,
         "columna": "funcion_desc",
         "titulo": "Funcion"
       },
@@ -309,30 +287,30 @@
         "labels": [
           "Desarrollo de la Educacion Superior",
           "Fondo Nacional de Incentivo Docente",
-          "Gestion y Asignacion de Becas a Estudiantes",
-          "Implementacion del Plan Federal Juana Manso",
-          "Fortalecimiento Edilicio de Jardines Infantiles",
-          "Gestion Educativa y Politicas Socioeducativas",
           "Infraestructura y Equipamiento",
+          "Gestion Educativa",
           "Innovacion y Desarrollo de la Formacion Tecnologica",
-          "Mejoramiento de la Calidad Educativa",
+          "Acciones Compensatorias en Educacion",
+          "Acciones de Formacion Docente",
           "Actividades Centrales",
+          "Erogaciones Figurativas y Transferencias Varias",
+          "Informacion y Evaluacion de la Calidad Educativa",
           "Otros"
         ],
         "values": [
-          317898,
-          57372,
-          44191,
-          18106,
-          16376,
-          16162,
-          13530,
-          8378,
-          4090,
-          1917,
-          4358
+          27210,
+          4884,
+          1597,
+          1557,
+          1324,
+          935,
+          544,
+          205,
+          153,
+          88,
+          216
         ],
-        "total": 502379,
+        "total": 38712,
         "columna": "programa_desc",
         "titulo": "Programa"
       }

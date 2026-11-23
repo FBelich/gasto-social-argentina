@@ -1,34 +1,34 @@
 {
-  "anio": 2021,
+  "anio": 2013,
   "cards": [
     {
       "labels": [
         "Prestaciones de la Seguridad Social",
         "A Unidades Familiares",
-        "A Fondos Fiduciarios y otros Entes del SPNnF",
-        "A los Gobiernos Provinciales",
+        "A Instituciones Privadas Sin Fines de Lucro",
+        "Maquinaria y Equipo",
         "Sueldos y Salarios",
         "Servicios No Personales",
+        "A Fondos Fiduciarios y otros Entes del SPNnF",
         "Contribuciones Patronales",
         "Beneficios y Compensaciones",
-        "Prestaciones Sociales",
-        "Maquinaria y Equipo",
+        "Construcciones del Dominio Privado",
         "Otros"
       ],
       "values": [
-        3177969,
-        677923,
-        129097,
-        58538,
-        29555,
-        9760,
-        7975,
-        2429,
-        804,
-        746,
-        1291
+        222972,
+        34619,
+        7988,
+        3825,
+        3755,
+        2047,
+        1254,
+        891,
+        189,
+        114,
+        205
       ],
-      "total": 4096087,
+      "total": 277858,
       "columna": "clasificador_economico_8_digitos_desc",
       "titulo": "Clasificador Economico 8 Digitos"
     },
@@ -37,30 +37,30 @@
         "Recursos Propios",
         "Tesoro Nacional",
         "Crédito Interno",
-        "Crédito Externo",
-        "Transferencias Externas"
+        "Crédito Externo"
       ],
       "values": [
-        2586833,
-        974066,
-        534985,
-        200,
-        3
+        220224,
+        57402,
+        232,
+        0
       ],
-      "total": 4096087,
+      "total": 277858,
       "columna": "fuente_financiamiento_desc",
       "titulo": "Fuente Financiamiento"
     },
     {
       "labels": [
         "Seguridad Social",
-        "Salud"
+        "Salud",
+        "Educación y Cultura"
       ],
       "values": [
-        3983514,
-        112574
+        265753,
+        7988,
+        4117
       ],
-      "total": 4096087,
+      "total": 277858,
       "columna": "funcion_desc",
       "titulo": "Funcion"
     },
@@ -68,28 +68,26 @@
       "labels": [
         "Prestaciones Previsionales",
         "Asignaciones Familiares",
-        "Transferencias y Contribuciones a la Seguridad Social y Organismos Descentralizados",
-        "Pensiones No Contributivas (Decreto N° 746/2017)",
         "Atencion Ex-Cajas Provinciales",
+        "Transferencias y Contribuciones a la Seguridad Social y Organismos Descentralizados",
         "Actividades Centrales",
+        "Asistencia Financiera al Programa 'Conectar Igualdad.com.ar'",
+        "Atencion Pensiones Ex-Combatientes",
         "Complementos a las Prestaciones Previsionales",
-        "Pension Universal para el Adulto Mayor",
-        "Atencion Pensiones Ex-Combatientes y Regimen Reparatorio Ley Nº26.913",
         "Seguro de Desempleo"
       ],
       "values": [
-        2901233,
-        572472,
-        194452,
-        104629,
-        98522,
-        69084,
-        63882,
-        51263,
-        22322,
-        18228
+        209172,
+        33465,
+        11955,
+        9241,
+        6909,
+        4117,
+        1845,
+        646,
+        508
       ],
-      "total": 4096087,
+      "total": 277858,
       "columna": "programa_desc",
       "titulo": "Programa"
     }

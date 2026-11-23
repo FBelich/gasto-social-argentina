@@ -1,34 +1,34 @@
 {
-  "anio": 2021,
+  "anio": 2013,
   "cards": [
     {
       "labels": [
         "A las Universidades Nacionales",
         "A los Gobiernos Provinciales",
-        "A Unidades Familiares",
-        "Maquinaria y Equipo",
         "A las instituciones de enseñanza provinciales",
-        "Servicios No Personales",
-        "Construcciones del Dominio Privado",
+        "A Unidades Familiares",
         "Bienes de Consumo",
+        "Servicios No Personales",
+        "Sueldos y Salarios",
+        "A los Gobiernos Municipales",
         "A Instituciones Privadas Sin Fines de Lucro",
-        "Activos Intangibles",
+        "Maquinaria y Equipo",
         "Otros"
       ],
       "values": [
-        312775,
-        95844,
-        47731,
-        12135,
-        11669,
-        5819,
-        4999,
-        3489,
-        2781,
-        2089,
-        3049
+        26967,
+        8205,
+        1607,
+        402,
+        326,
+        318,
+        283,
+        180,
+        157,
+        113,
+        155
       ],
-      "total": 502379,
+      "total": 38712,
       "columna": "clasificador_economico_8_digitos_desc",
       "titulo": "Clasificador Economico 8 Digitos"
     },
@@ -36,18 +36,20 @@
       "labels": [
         "Tesoro Nacional",
         "Crédito Interno",
-        "Recursos con Afectación Específica",
         "Crédito Externo",
-        "Transferencias Externas"
+        "Transferencias Externas",
+        "Recursos con Afectación Específica",
+        "Transferencias Internas"
       ],
       "values": [
-        405595,
-        70006,
-        18176,
-        8597,
-        6
+        34215,
+        4063,
+        373,
+        49,
+        13,
+        0
       ],
-      "total": 502379,
+      "total": 38712,
       "columna": "fuente_financiamiento_desc",
       "titulo": "Fuente Financiamiento"
     },
@@ -58,11 +60,11 @@
         "Ciencia y Técnica"
       ],
       "values": [
-        495408,
-        5201,
-        1771
+        38177,
+        317,
+        218
       ],
-      "total": 502379,
+      "total": 38712,
       "columna": "funcion_desc",
       "titulo": "Funcion"
     },
@@ -70,30 +72,30 @@
       "labels": [
         "Desarrollo de la Educacion Superior",
         "Fondo Nacional de Incentivo Docente",
-        "Gestion y Asignacion de Becas a Estudiantes",
-        "Implementacion del Plan Federal Juana Manso",
-        "Fortalecimiento Edilicio de Jardines Infantiles",
-        "Gestion Educativa y Politicas Socioeducativas",
         "Infraestructura y Equipamiento",
+        "Gestion Educativa",
         "Innovacion y Desarrollo de la Formacion Tecnologica",
-        "Mejoramiento de la Calidad Educativa",
+        "Acciones Compensatorias en Educacion",
+        "Acciones de Formacion Docente",
         "Actividades Centrales",
+        "Erogaciones Figurativas y Transferencias Varias",
+        "Informacion y Evaluacion de la Calidad Educativa",
         "Otros"
       ],
       "values": [
-        317898,
-        57372,
-        44191,
-        18106,
-        16376,
-        16162,
-        13530,
-        8378,
-        4090,
-        1917,
-        4358
+        27210,
+        4884,
+        1597,
+        1557,
+        1324,
+        935,
+        544,
+        205,
+        153,
+        88,
+        216
       ],
-      "total": 502379,
+      "total": 38712,
       "columna": "programa_desc",
       "titulo": "Programa"
     }

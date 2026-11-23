@@ -5,10 +5,10 @@
     "color": "#007AFF",
     "color_light": "rgba(0,122,255,.12)",
     "anio_inicio": 2002,
-    "anio_fin": 2021,
-    "total_historico": 11491493,
-    "total_ultimo_anio": 4096087,
-    "ultima_actualizacion": "2026-11-16 15:19"
+    "anio_fin": 2013,
+    "total_historico": 1086112,
+    "total_ultimo_anio": 277858,
+    "ultima_actualizacion": "2026-11-23 17:48"
   },
   "timeseries": {
     "labels": [
@@ -22,10 +22,8 @@
       2009,
       2010,
       2011,
-      2018,
-      2019,
-      2020,
-      2021
+      2012,
+      2013
     ],
     "total": [
       18305,
@@ -38,10 +36,8 @@
       88680,
       117232,
       158508,
-      1407379,
-      2024664,
-      3363156,
-      4096087
+      208047,
+      277858
     ],
     "datasets": [
       {
@@ -57,10 +53,8 @@
           70903,
           88358,
           122009,
-          1122621,
-          1614485,
-          2283743,
-          3177969
+          168715,
+          222972
         ]
       },
       {
@@ -76,67 +70,8 @@
           10074,
           19375,
           22477,
-          195532,
-          290617,
-          919111,
-          677923
-        ]
-      },
-      {
-        "label": "A Fondos Fiduciarios y otros Entes del SPNnF",
-        "data": [
-          0,
-          0,
-          48,
-          64,
-          91,
-          137,
-          203,
-          397,
-          538,
-          730,
-          47306,
-          67127,
-          92111,
-          129097
-        ]
-      },
-      {
-        "label": "A los Gobiernos Provinciales",
-        "data": [
-          268,
-          472,
-          1150,
-          1925,
-          1705,
-          1249,
-          1768,
-          2451,
-          2354,
-          717,
-          19529,
-          25059,
-          36225,
-          58538
-        ]
-      },
-      {
-        "label": "Sueldos y Salarios",
-        "data": [
-          0,
-          0,
-          0,
-          219,
-          308,
-          423,
-          763,
-          1238,
-          1633,
-          2268,
-          11777,
-          14893,
-          18103,
-          29555
+          25305,
+          34619
         ]
       },
       {
@@ -153,47 +88,7 @@
           0,
           0,
           0,
-          0,
-          0,
           0
-        ]
-      },
-      {
-        "label": "Servicios No Personales",
-        "data": [
-          0,
-          0,
-          0,
-          152,
-          196,
-          304,
-          328,
-          642,
-          1104,
-          1797,
-          4969,
-          5864,
-          6512,
-          9760
-        ]
-      },
-      {
-        "label": "Contribuciones Patronales",
-        "data": [
-          0,
-          0,
-          0,
-          34,
-          46,
-          60,
-          98,
-          232,
-          336,
-          471,
-          3195,
-          4053,
-          4895,
-          7975
         ]
       },
       {
@@ -209,65 +104,146 @@
           2547,
           3164,
           4373,
-          3,
-          3,
-          1,
-          4
+          6045,
+          7988
         ]
       },
       {
-        "label": "Beneficios y Compensaciones",
+        "label": "A los Gobiernos Provinciales",
+        "data": [
+          268,
+          472,
+          1150,
+          1925,
+          1705,
+          1249,
+          1768,
+          2451,
+          2354,
+          717,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "Sueldos y Salarios",
         "data": [
           0,
           0,
           0,
-          7,
-          9,
-          11,
-          37,
-          42,
+          219,
+          308,
+          423,
+          763,
+          1238,
+          1633,
+          2268,
+          3070,
+          3755
+        ]
+      },
+      {
+        "label": "Servicios No Personales",
+        "data": [
+          0,
+          0,
+          0,
+          152,
+          196,
+          304,
+          328,
+          642,
+          1104,
+          1797,
+          2138,
+          2047
+        ]
+      },
+      {
+        "label": "Maquinaria y Equipo",
+        "data": [
+          0,
+          0,
+          0,
+          5,
+          13,
+          18,
+          33,
+          46,
+          160,
+          3359,
+          719,
+          3825
+        ]
+      },
+      {
+        "label": "A unidades familiares",
+        "data": [
+          1816,
+          1518,
+          1718,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "A Fondos Fiduciarios y otros Entes del SPNnF",
+        "data": [
+          0,
+          0,
+          48,
           64,
-          130,
-          1087,
-          1179,
-          1202,
-          2429
+          91,
+          137,
+          203,
+          397,
+          538,
+          730,
+          954,
+          1254
         ]
       }
     ],
     "clasificador_usado": "clasificador_economico_8_digitos_desc"
   },
   "composition": {
-    "anio": 2021,
+    "anio": 2013,
     "cards": [
       {
         "labels": [
           "Prestaciones de la Seguridad Social",
           "A Unidades Familiares",
-          "A Fondos Fiduciarios y otros Entes del SPNnF",
-          "A los Gobiernos Provinciales",
+          "A Instituciones Privadas Sin Fines de Lucro",
+          "Maquinaria y Equipo",
           "Sueldos y Salarios",
           "Servicios No Personales",
+          "A Fondos Fiduciarios y otros Entes del SPNnF",
           "Contribuciones Patronales",
           "Beneficios y Compensaciones",
-          "Prestaciones Sociales",
-          "Maquinaria y Equipo",
+          "Construcciones del Dominio Privado",
           "Otros"
         ],
         "values": [
-          3177969,
-          677923,
-          129097,
-          58538,
-          29555,
-          9760,
-          7975,
-          2429,
-          804,
-          746,
-          1291
+          222972,
+          34619,
+          7988,
+          3825,
+          3755,
+          2047,
+          1254,
+          891,
+          189,
+          114,
+          205
         ],
-        "total": 4096087,
+        "total": 277858,
         "columna": "clasificador_economico_8_digitos_desc",
         "titulo": "Clasificador Economico 8 Digitos"
       },
@@ -276,30 +252,30 @@
           "Recursos Propios",
           "Tesoro Nacional",
           "Crédito Interno",
-          "Crédito Externo",
-          "Transferencias Externas"
+          "Crédito Externo"
         ],
         "values": [
-          2586833,
-          974066,
-          534985,
-          200,
-          3
+          220224,
+          57402,
+          232,
+          0
         ],
-        "total": 4096087,
+        "total": 277858,
         "columna": "fuente_financiamiento_desc",
         "titulo": "Fuente Financiamiento"
       },
       {
         "labels": [
           "Seguridad Social",
-          "Salud"
+          "Salud",
+          "Educación y Cultura"
         ],
         "values": [
-          3983514,
-          112574
+          265753,
+          7988,
+          4117
         ],
-        "total": 4096087,
+        "total": 277858,
         "columna": "funcion_desc",
         "titulo": "Funcion"
       },
@@ -307,28 +283,26 @@
         "labels": [
           "Prestaciones Previsionales",
           "Asignaciones Familiares",
-          "Transferencias y Contribuciones a la Seguridad Social y Organismos Descentralizados",
-          "Pensiones No Contributivas (Decreto N° 746/2017)",
           "Atencion Ex-Cajas Provinciales",
+          "Transferencias y Contribuciones a la Seguridad Social y Organismos Descentralizados",
           "Actividades Centrales",
+          "Asistencia Financiera al Programa 'Conectar Igualdad.com.ar'",
+          "Atencion Pensiones Ex-Combatientes",
           "Complementos a las Prestaciones Previsionales",
-          "Pension Universal para el Adulto Mayor",
-          "Atencion Pensiones Ex-Combatientes y Regimen Reparatorio Ley Nº26.913",
           "Seguro de Desempleo"
         ],
         "values": [
-          2901233,
-          572472,
-          194452,
-          104629,
-          98522,
-          69084,
-          63882,
-          51263,
-          22322,
-          18228
+          209172,
+          33465,
+          11955,
+          9241,
+          6909,
+          4117,
+          1845,
+          646,
+          508
         ],
-        "total": 4096087,
+        "total": 277858,
         "columna": "programa_desc",
         "titulo": "Programa"
       }
