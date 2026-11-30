@@ -1,34 +1,34 @@
 {
-  "anio": 2013,
+  "anio": 2023,
   "cards": [
     {
       "labels": [
-        "A las Universidades Nacionales",
-        "A los Gobiernos Provinciales",
-        "A las instituciones de enseñanza provinciales",
-        "A Unidades Familiares",
-        "Bienes de Consumo",
-        "Servicios No Personales",
-        "Sueldos y Salarios",
-        "A los Gobiernos Municipales",
-        "A Instituciones Privadas Sin Fines de Lucro",
-        "Maquinaria y Equipo",
+        "A las universidades nacionales",
+        "A la Administración Pública Provincial",
+        "A unidades familiares",
+        "Maquinaria y equipo",
+        "Servicios no personales",
+        "Bienes de consumo",
+        "A las instituciones de enseñanza provinciales y municipales",
+        "A la Administración Pública Municipal",
+        "A instituciones privadas sin fines de lucro",
+        "Sueldos y salarios",
         "Otros"
       ],
       "values": [
-        26967,
-        8205,
-        1607,
-        402,
-        326,
-        318,
-        283,
-        180,
-        157,
-        113,
-        155
+        1358478,
+        485422,
+        312511,
+        113591,
+        55061,
+        35374,
+        14207,
+        12701,
+        12320,
+        9122,
+        6720
       ],
-      "total": 38712,
+      "total": 2415507,
       "columna": "clasificador_economico_8_digitos_desc",
       "titulo": "Clasificador Economico 8 Digitos"
     },
@@ -37,19 +37,19 @@
         "Tesoro Nacional",
         "Crédito Interno",
         "Crédito Externo",
-        "Transferencias Externas",
         "Recursos con Afectación Específica",
+        "Transferencias Externas",
         "Transferencias Internas"
       ],
       "values": [
-        34215,
-        4063,
-        373,
-        49,
-        13,
+        1201663,
+        1191348,
+        22374,
+        122,
+        0,
         0
       ],
-      "total": 38712,
+      "total": 2415507,
       "columna": "fuente_financiamiento_desc",
       "titulo": "Fuente Financiamiento"
     },
@@ -57,14 +57,14 @@
       "labels": [
         "Educación y Cultura",
         "Salud",
-        "Ciencia y Técnica"
+        "Ciencia, Tecnología e Innovación"
       ],
       "values": [
-        38177,
-        317,
-        218
+        2392889,
+        14768,
+        7849
       ],
-      "total": 38712,
+      "total": 2415507,
       "columna": "funcion_desc",
       "titulo": "Funcion"
     },
@@ -72,30 +72,30 @@
       "labels": [
         "Desarrollo de la Educacion Superior",
         "Fondo Nacional de Incentivo Docente",
+        "Gestion y Asignacion de Becas a Estudiantes",
+        "Gestion Educativa y Politicas Socioeducativas",
+        "Conectar Igualdad",
         "Infraestructura y Equipamiento",
-        "Gestion Educativa",
+        "Mejoramiento de la Calidad Educativa",
         "Innovacion y Desarrollo de la Formacion Tecnologica",
-        "Acciones Compensatorias en Educacion",
-        "Acciones de Formacion Docente",
+        "Fortalecimiento Edilicio de Jardines Infantiles",
         "Actividades Centrales",
-        "Erogaciones Figurativas y Transferencias Varias",
-        "Informacion y Evaluacion de la Calidad Educativa",
         "Otros"
       ],
       "values": [
-        27210,
-        4884,
-        1597,
-        1557,
-        1324,
-        935,
-        544,
-        205,
-        153,
-        88,
-        216
+        1380749,
+        333172,
+        294635,
+        116971,
+        105691,
+        57938,
+        37669,
+        31284,
+        29965,
+        11428,
+        16003
       ],
-      "total": 38712,
+      "total": 2415507,
       "columna": "programa_desc",
       "titulo": "Programa"
     }
